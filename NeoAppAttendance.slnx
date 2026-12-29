@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NeoAppAttendance.Api/NeoAppAttendance.Api.csproj" />
+  <Project Path="NeoAppAttendance.Mobile/NeoAppAttendance.Mobile.csproj" />
+</Solution>
